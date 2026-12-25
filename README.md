@@ -12,6 +12,12 @@ Trends in complaint submissions.
 Negative sentiment patterns in complaint narratives.
 Recurring themes in customer complaints.
 
+Business Problem
+Financial institutions receive a large volume of customer complaints across different products, companies, and geographical locations. However, analyzing complaint volumes and predefined issue categories alone does not provide sufficient understanding of customer experiences and the underlying reasons for dissatisfaction.
+The objective of this project is to analyze structured complaint data using Data Analytics techniques and extract meaningful insights from unstructured customer complaint descriptions using Natural Language Processing (NLP).
+The analysis will identify complaint trends, product and company performance, customer sentiment, recurring complaint themes, and the major factors contributing to negative customer experiences.
+The final objective is to generate actionable, data-driven recommendations that can help financial institutions improve customer experience and complaint management.
+
 Tools & Technologies
 Python
 Pandas and NumPy
